@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/nhs-t10/fractal/master/markdown/small.png" width="50"/>
+<p align="center"><img src="https://raw.githubusercontent.com/nhs-t10/fractal/master/markdown/small.png" width="50" align="center"/></p>
