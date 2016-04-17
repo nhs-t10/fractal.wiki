@@ -1,5 +1,3 @@
-# Control Query Language
-
 To keep control mappings clean, we opted for a centralized way to query for the values of your given gamepad control. The structure is very simple:
 
 `<Shift?><Control><Gamepad #>`
