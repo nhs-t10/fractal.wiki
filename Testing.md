@@ -9,7 +9,7 @@ The ideal testing setup involves running an opmode which outputs like so:
 ```
 [✓] Motor 1 functional.
 [✓] Motor 2 functional.
-UNCAUGHT EXCEPTION: could not find motor "m3"
+EXCEPTION: could not find motor "m3"
 [×] Motor 3 NONFUNCTIONAL.
 ```
 
