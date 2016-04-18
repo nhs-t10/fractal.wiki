@@ -5,3 +5,7 @@
  - Servo
   * Continuous Servo
   * Normal Servo
+* Sensors
+ - IMU
+ - Color
+ - Ultrasonic
