@@ -1,7 +1,7 @@
 * [[Opmodes]]
-* Controllers
-* Organs
+* [[Controllers]]
+* [[Organs]]
 * [[Tissues]]
-* Neurons
-* Statics
-* Debugging
+* [[Neurons]]
+* [[Statics]]
+* [[Debugging]]
