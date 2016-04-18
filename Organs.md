@@ -1,4 +1,4 @@
-Organs contain [[Tissues]]. They represent a real mechanism on the robot, and contain public methods which move these mechanisms. They are controlled by [[Controllers]].
+Organs contain [[Tissues]]. They represent a real mechanism on the robot, and contain public methods which move these mechanisms. They are controlled by [[Controllers]] by being passed in as an argument.
 
 * DriveTrain
  - TreadDriveTrain
