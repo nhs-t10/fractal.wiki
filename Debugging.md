@@ -13,6 +13,6 @@ There are two arguments to logLine:
 
 You can also filter out low-priority messages by calling `Logger.setMode(int mode)`.
 
-Closer to `1` is high priority, further is lower. A small log level would likely be `1`, while a verbose log level would be `10`. It is up to you what your priority should be.
+Closer to `1` is high priority, higher is lower. A small log level would likely be `1`, while a verbose log level would be `10`. It is up to you what your priority should be.
 
 To clear the logger, call `Logger.clear()`.
