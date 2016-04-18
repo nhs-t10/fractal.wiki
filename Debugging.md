@@ -4,7 +4,7 @@ The main method of debugging is the `Logger`. The logger must obviously be initi
 Logger.logLine("Stuff works.", 1);
 ```
 
-to add a message to the debugger/logger.
+to add a message to the debugger/logger. Because it's static, any component can add messages to the logger.
 
 There are two arguments to logLine:
 
