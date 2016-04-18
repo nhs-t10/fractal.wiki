@@ -8,6 +8,8 @@ Hardware.init(hardwareMap);
 
 ##Control Parser
 
+*only if teleop*
+
 ```java
 ControlParser.init(gamepad1, gamepad2, Controls.Shift);
 ```
