@@ -3,4 +3,4 @@ Organs contain [[Tissues]]. They represent a real mechanism on the robot, and co
 * DriveTrain
  - TreadDriveTrain
  - TwoWheelDriveTrain
-* Instruments (sensor array)
+* Instruments (sensor array) (static)
