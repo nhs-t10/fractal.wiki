@@ -11,3 +11,9 @@ Hardware.init(hardwareMap);
 ```java
 ControlParser.init(gamepad1, gamepad2, Controls.Shift);
 ```
+
+##Logger
+
+```java
+Logger.init(telemetry);
+```
