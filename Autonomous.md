@@ -11,7 +11,7 @@ The `T10Autonomous` abstract opmode manages the linearity of these phases. A reg
 
 #What are phases?
 
-Phases are **supercontrollers**, AKA [[controllers|Organs]] which consume multiple smaller controllers if not already consuming [[organs|Organs]] upfront. For example, the Approach Beacon controller may contain the following controllers:
+Phases are **supercontrollers**, AKA [[controllers|Controllers]] which consume multiple smaller controllers if not already consuming [[organs|Organs]] upfront. For example, the Approach Beacon controller may contain the following controllers:
 
 * Head to wall
 * Sweep up blocks
