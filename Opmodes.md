@@ -3,5 +3,5 @@ Opmodes are where [[Organs]] and [[Controllers]] come together to form a sequent
 You can mix and match these components in the opmode.
 
 * Teleop
-* Autonomous
+* [[Autonomous]]
 * FullTest
