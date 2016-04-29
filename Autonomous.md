@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/nhs-t10/fractal/master/markdown/Autonomous%20fractal.png" width="800" />
+
 Autonomous opmodes operate without human input. Thus, the actions of our robot will take up different **phases** throughout the match's autonomous period, such as this series:
 
 * Approach Beacon
