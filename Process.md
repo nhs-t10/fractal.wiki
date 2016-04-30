@@ -3,6 +3,6 @@ Because of how components are laid out, it's very easy to add/change features.
 ##When creating a component
 
 * Figure out its classification. Is it an [[organ|Organs]]? [[controller|Controllers]]?
-* Add & label it to the trello board
+* Add & label it to the [trello board](https://trello.com/b/SLRRW2BQ/software)
 * Make sure it's somewhat annotated (commented in the top of the class)
 * Make sure it's testable (test method)
