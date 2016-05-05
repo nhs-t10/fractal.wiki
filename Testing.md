@@ -1,4 +1,4 @@
-Every component we write should be **categorically unit testable**. This is inherently necessary in the code if you `implements Component`.
+Every component we write should be **categorically unit testable**. This is inherently necessary in the code if you `extends Component`.
 
 That means we should be able to test every bit of functionality on the robot quickly and efficiently.
 
