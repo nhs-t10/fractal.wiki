@@ -6,6 +6,6 @@ In autonomous-related opmodes, you may want to use *supercontrollers* for situat
 
 Most controllers correspond to different [[Organs]]. However, there can be multiple controllers for a given organ, for instance multiple macros to turn a specific number of degrees on the drivetrain organ.
 
-If you have certain team-based contingencies, such as "move arm to the left if on blue, right if on red", these should absolutely be defined in specialized Controllers. The contingency itself could be an argument (`Team.RED` vs `Team.BLUE`).
+If you have certain team-based contingencies, such as "move arm to the left if on blue, right if on red", these should absolutely be acknowledged in the respective controllers. The contingency itself could be an argument for the controller's constructor (`Team.RED` vs `Team.BLUE`).
 
 * OneStickDrive
