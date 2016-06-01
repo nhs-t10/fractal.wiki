@@ -1,0 +1,3 @@
+The instruments is an [[organ|Organs]] which acts as an asynchronous state container for all sensor values. This means sensors can be polled automatically in their own thread, and the static values which come are the ones manipulated by [[Controllers]]. This also allows for easier debugging of sensor values and how they work together.
+
+This also makes instruments mounted to moving parts easier to work with.
