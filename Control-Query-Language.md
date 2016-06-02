@@ -32,3 +32,8 @@ To check whether both `Shift` and `A` are being pressed on `Gamepad 1`, your que
 | left stick button | `left_stick_button` | `LSB` | `bool` |
 | right stick x and y | `right_stick_x, right_stick_y` | `RS` | `ArrayList<float>` `[Float x, Float y]` |
 | left stick x and y | `left_stick_x, left_stick_y` | `LS` | `ArrayList<float>` `[Float x, Float y]` |
+
+
+##ControlParser
+
+CQL's use is available as `ControlParser`, which is wired already to the controllers. For `float`-related controls, you call `ControlParser.range("MYQUERY")`. For `bool`-related controls, call `ControlParser.button("MYQUERY");`. Either will return an `ArrayList` with the relevant controls returned in order. The `shift` bool, if specified, will always return first.
