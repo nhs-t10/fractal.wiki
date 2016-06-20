@@ -4,7 +4,7 @@ All controllers contain a `tick()` boolean, which will perform methods on all re
 
 Because of the disparity between teleop and autonomous-class controllers, they are separated into different folders.
 
-In autonomous-related opmodes, you may want to use *supercontrollers* for situations requiring multiple controllers ticking at once (approach a beacon and read sensor values while waving a servo arm rapidly). The supercontroller is the one which is ultimately registered into the autonomous opmode, so once that supercontroller has finished its task, it will return `true`.
+In [[Autonomous|autonomous]]-related opmodes, you may want to use *supercontrollers* for situations requiring multiple controllers ticking at once (approach a beacon and read sensor values while waving a servo arm rapidly). The supercontroller is the one which is ultimately registered into the autonomous opmode, so once that supercontroller has finished its task, it will return `true`.
 
 Most controllers correspond to different [[Organs]]. However, there can be multiple controllers for a given organ, for instance multiple macros to turn a specific number of degrees on the drivetrain organ.
 
