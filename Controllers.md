@@ -1,6 +1,6 @@
 Controllers translate human or autonomous input into [[organ|Organs]] actions. Human input can be taken from the [[ControlParser|Control Query Language]], while autonomous input can be taken from sensor [[Tissues]]/[[Organs]]. These inputs are then processed by [[Neurons]].
 
-All controllers contain a `tick()` boolean, which will perform methods on all relevant organs. Returning `true` means the controller no longer needs to be ticked, which is useful for [[Autonomous]]-related opmodes where different actions are "phased" out.
+All controllers contain a `tick()` boolean, which will perform methods on all relevant organs. Returning `true` means the controller no longer needs to be ticked, which is useful for [[autonomous|Autonomous]]-related opmodes where different actions are "phased" out.
 
 Because of the disparity between teleop and autonomous-class controllers, they are separated into different folders.
 
