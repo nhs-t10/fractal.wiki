@@ -1,4 +1,4 @@
-The main method of debugging is the `Logger`. The logger must obviously be initialized, but after that, one only needs to call:
+The main method of debugging is the `Logger`, a scrolling console which proves superior to the built-in `telemetry`. The logger must obviously be initialized, but after that, one only needs to call:
 
 ```java
 Logger.logLine("Stuff works.", 1);
