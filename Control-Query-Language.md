@@ -36,4 +36,4 @@ To check whether both `Shift` and `A` are being pressed on `Gamepad 1`, your que
 
 ##ControlParser
 
-CQL's use is available as `ControlParser`, which is wired already to the controllers. For `float`-related controls, you call `ControlParser.range("MYQUERY")`. For `bool`-related controls, call `ControlParser.button("MYQUERY");`. Either will return an `ArrayList` with the relevant controls returned in order. The `shift` bool, if specified, will always return first.
+CQL's use is available as `ControlParser`, which is wired already to the controllers. For `float`-related controls, you call `ControlParser.range("MYQUERY")`. For `bool`-related controls, call `ControlParser.button("MYQUERY");`.
