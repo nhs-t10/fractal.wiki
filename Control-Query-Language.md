@@ -26,8 +26,8 @@ To check whether both `Shift` and `A` are being pressed on `Gamepad 1`, your que
 | dpad up | `dpad_up` | `DU` | `bool` |
 | left bumper | `left_bumper` | `LB` | `bool` |
 | right bumper | `right_bumper` | `RB` | `bool` |
-| left trigger | `left_trigger` | `LT` | `float` |
-| right trigger | `right_trigger` | `RT` | `float` |
+| left trigger | `left_trigger` | `LT` | `ArrayList<float>` `[Float y]` |
+| right trigger | `right_trigger` | `RT` | `ArrayList<float>` `[Float y]` |
 | right stick button | `right_stick_button` | `RSB` | `bool` |
 | left stick button | `left_stick_button` | `LSB` | `bool` |
 | right stick x and y | `right_stick_x, right_stick_y` | `RS` | `ArrayList<float>` `[Float x, Float y]` |
