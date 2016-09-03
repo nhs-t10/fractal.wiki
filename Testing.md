@@ -17,4 +17,4 @@ By doing this, we can catch errors early and often. We can also see every part o
 
 ##The Test Selector
 
-The test selector opmode allows for easy testing of [[Organs]]. One can use the joystick and `A1` controls to select an organ and test it, respectively.
+The test selector opmode allows for easy testing of [[Organs]]. One can use the joystick and `A1` controls to select an organ from the onscreen menu and test it, respectively.
