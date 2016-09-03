@@ -20,3 +20,5 @@ For making advanced UIs, construct a list of lines yourself, and feed it using `
 To mimic the original key-value behavior of `telemetry`, just use `Logger.addData("key", "value");`
 
 To clear the logger, call `Logger.clear()`.
+
+See also: [[Testing]]
