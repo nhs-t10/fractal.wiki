@@ -14,3 +14,7 @@ EXCEPTION: could not find motor "m3"
 ```
 
 By doing this, we can catch errors early and often. We can also see every part of the robot at work.
+
+##The Test Selector
+
+The test selector opmode allows for easy testing of [[Organs]]. One can use the joystick and `A1` controls to select an organ and test it, respectively.
