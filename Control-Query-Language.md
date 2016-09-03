@@ -1,4 +1,4 @@
-To keep control mappings clean, we opted for a centralized way to query for the values of your given gamepad control. The structure is very simple:
+To keep control mappings clean, we opted for a centralized way to query for the values of your given gamepad control. This allows us to easily reconfigure control mappings by just changing a string. The structure is very simple:
 
 `<Shift?><Control><Gamepad #>`
 
