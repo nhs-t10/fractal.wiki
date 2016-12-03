@@ -4,7 +4,7 @@ To keep control mappings clean, we opted for a centralized way to query for the 
 
 * `Shift` - an optional `^` character to add to the beginning to check for the set button assigned to `shift`.
 * `Control` - the control we are querying for. Different controls detailed below.
-* `Gamepad #` - in a standard FTC game, there are two gamepads. We want to query one of them. It can either be `1` or `2`. If you want a control to be available for both gamepads, instead use the wildcard-copilot operator, `*`, as in `Y*`.
+* `Gamepad #` - in a standard FTC game, there are two gamepads. We want to query one of them. It can either be `1` or `2`. If you want a control to be available for both gamepads, instead use the wildcard-copilot operator, `*`, as in `Y*`, but this currently only works for buttons.
 
 ##Example
 
