@@ -20,6 +20,9 @@ To check whether both `Shift` and `A` are being pressed on `Gamepad 1`, your que
 | button b | `b` | `B` | `boolean` |
 | button x | `x` | `X` | `boolean` |
 | button y | `y` | `Y` | `boolean` |
+| button back | `back` | `BK` | `boolean` |
+| button start | `start` | `ST` | `boolean` |
+| button guide (the logitech logo) | `guide` | `GD` | `boolean` |
 | dpad down | `dpad_down` | `DD` | `boolean` |
 | dpad left | `dpad_left` | `DL` | `boolean` |
 | dpad right | `dpad_right` | `DR` | `boolean` |
