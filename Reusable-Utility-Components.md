@@ -1,4 +1,4 @@
-Here is a list of the very nice utility components:
+Here is a list of some very nice utility components:
 
 ## Neurons
 
