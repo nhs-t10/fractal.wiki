@@ -15,6 +15,8 @@ You can also filter out low-priority messages by calling `Logger.setMode(int mod
 
 Closer to `1` is high priority, higher numbers is lower priority. A small log level would likely be `1`, while a verbose log level would be `10`. It is up to you what your priority should be.
 
+If you want to log to a `.csv` file, use `Logger.logFile("key", "value,value")`.
+
 For making advanced UIs, construct a list of lines yourself, and feed it using `Logger.logLines(ArrayList<String>);`.
 
 To mimic the original key-value behavior of `telemetry`, just use `Logger.addData("key", "value");`
